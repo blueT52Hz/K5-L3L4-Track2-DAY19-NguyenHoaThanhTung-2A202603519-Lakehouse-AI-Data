@@ -34,6 +34,8 @@ Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn l
 
 ### M3 — Delete-But-Still-There
 
+- [Log kiểm thử M3](../../lab/results/pytest-m3.txt)
+
 Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn log. Giải thích bằng kết quả của bạn: Sau delete: latest không có chunk, snapshot cũ và file vẫn còn. Sau expire: API qua catalog không đọc snapshot cũ. Sau cleanup: file thu hồi không còn.
 
 ### M4 — Hash-Keyed Incremental Re-Embed
