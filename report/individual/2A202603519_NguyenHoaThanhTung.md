@@ -46,6 +46,8 @@ Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn l
 
 ### M5 — Partition Pruning
 
+- [Log kiểm thử M5](../../lab/results/pytest-m5.txt)
+
 Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn log. Giải thích bằng kết quả của bạn: Plan có 4 file, bỏ qua ít nhất 2 file và trả đúng CHUNK-COD-01A, CHUNK-COD-01B.
 
 ### Stretch S1: v2→v3 (tùy chọn, +5)
