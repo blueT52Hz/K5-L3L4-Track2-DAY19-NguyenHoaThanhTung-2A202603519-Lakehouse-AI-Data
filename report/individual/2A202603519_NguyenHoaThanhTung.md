@@ -28,6 +28,8 @@ Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn l
 
 ### M2 — Direct Path và Catalog
 
+- [Log kiểm thử M2](../../lab/results/pytest-m2.txt)
+
 Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn log. Giải thích bằng kết quả của bạn: Direct path đọc 8 dòng và từ chối ghi; catalog ghi được dòng thứ 9, snapshot tiến lên.
 
 ### M3 — Delete-But-Still-There
