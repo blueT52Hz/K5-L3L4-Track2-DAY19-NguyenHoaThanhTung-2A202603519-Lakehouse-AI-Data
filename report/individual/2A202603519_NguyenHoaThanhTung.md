@@ -1,4 +1,4 @@
-# Báo cáo cá nhân — Lab 19
+# Báo cáo cá nhân - Lab 19
 
 ## 1. Thông tin
 
@@ -17,7 +17,7 @@ Các thí nghiệm còn lại theo dõi cách catalog ghi một phiên bản m�
 
 ## 3. Kết quả và bằng chứng
 
-Các test M1–M5 dùng lệnh `python lab/tools/test_lab.py lab/tests/autograder -k m1 -v`, thay `m1` bằng tên milestone tương ứng. S1 dùng `python lab/tools/test_lab.py lab/tests/autograder -m stretch -v`.
+Các test M1-M5 dùng lệnh `python lab/tools/test_lab.py lab/tests/autograder -k m1 -v`, thay `m1` bằng tên milestone tương ứng. S1 dùng `python lab/tools/test_lab.py lab/tests/autograder -m stretch -v`.
 
 | Phần | Quan sát và giải thích | Commit và bằng chứng |
 |---|---|---|
@@ -45,9 +45,9 @@ $testTemp = Join-Path $env:TEMP ([guid]::NewGuid().ToString())
 
 Các lần chạy đã ghi nhận 8/8 test core, 20/20 test biên và FROZEN, cùng 2/2 test stretch đạt. Kiểm tra checksum xác nhận 17/17 file được bảo vệ khớp bản phát hành. Bảng ở mục 3 đối chiếu từng hành vi với kết quả quan sát. [Log core](../../lab/results/pytest-core.txt) · [Log edge và FROZEN](../../lab/results/pytest-edge.txt) · [Log stretch](../../lab/results/pytest-stretch.txt) · [Rubric](../../docs/RUBRIC.md)
 
-Codex hướng dẫn triển khai code CP1–CP5 và S1, chạy test.
+Codex hướng dẫn triển khai code CP1-CP5 và S1, chạy test.
 
-Codex đã chạy lại hai test M1. Pytest trả về `2 passed, 8 deselected in 0.41s`. Phép kiểm tra dùng cùng một chunk để đối chiếu dữ liệu đọc theo snapshot trong manifest với dữ liệu đọc ở snapshot hiện tại. [Mã nguồn M1](../../lab/src/template.py#L58)
+Codex đã chạy lại hai test M1. Pytest trả về `2 passed, 8 deselected in 0.35s`. Phép kiểm tra dùng cùng một chunk để đối chiếu dữ liệu đọc theo snapshot trong manifest với dữ liệu đọc ở snapshot hiện tại. [Mã nguồn M1](../../lab/src/template.py#L58)
 
 Có thể tái hiện kết quả từ thư mục gốc của repo bằng lệnh sau.
 
