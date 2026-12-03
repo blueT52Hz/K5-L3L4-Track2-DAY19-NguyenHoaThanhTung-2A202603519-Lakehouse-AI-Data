@@ -40,6 +40,8 @@ Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn l
 
 ### M4 — Hash-Keyed Incremental Re-Embed
 
+- [Log kiểm thử M4](../../lab/results/pytest-m4.txt)
+
 Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn log. Giải thích bằng kết quả của bạn: Số lần gọi lần lượt là 8, 2 và 8; tổng 18 hàng vector, đồng thời có 64d và 128d.
 
 ### M5 — Partition Pruning
