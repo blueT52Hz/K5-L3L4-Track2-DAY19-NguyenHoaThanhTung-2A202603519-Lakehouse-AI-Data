@@ -6,7 +6,7 @@
 - MSSV: 2A202603519
 - Lớp: K5-L3L4-Track2
 - Repo bài nộp: [Repo GitHub](https://github.com/blueT52Hz/K5-L3L4-Track2-DAY19-NguyenHoaThanhTung-2A202603519-Lakehouse-AI-Data)
-- Commit được nộp: [Điền mã commit chứa phiên bản code và bằng chứng dùng để nộp.]
+- Commit được nộp: [cb79028](https://github.com/blueT52Hz/K5-L3L4-Track2-DAY19-NguyenHoaThanhTung-2A202603519-Lakehouse-AI-Data/commit/cb79028) (code và bằng chứng kiểm thử).
 - Môi trường: Windows, Python 3.12.5, NumPy 2.0.2, pytest 8.4.2.
 
 ## 2. Tóm tắt cách làm
@@ -47,15 +47,15 @@ Các lần chạy đã ghi nhận 8/8 test core, 20/20 test biên và FROZEN, c�
 
 Codex hướng dẫn triển khai code CP1–CP5 và S1, chạy test.
 
-Mình chọn kiểm tra M1 vì cùng một chunk chính sách COD xuất hiện ở hai phiên bản dữ liệu. Khi chạy lệnh PowerShell ở mục 5, mình ghi nhận [điền dòng tổng kết pytest]. Trong `run_time_travel_proof`, mình đối chiếu hai lệnh đọc: `table.read_rows(snapshot_id=pinned["snapshot_id"])` dùng phiên bản đã ghi trong manifest, còn `table.read_rows()` dùng phiên bản hiện tại. [Mã nguồn M1](../../lab/src/template.py#L58)
+Codex đã chạy lại hai test M1. Pytest trả về `2 passed, 8 deselected in 0.41s`. Phép kiểm tra dùng cùng một chunk để đối chiếu dữ liệu đọc theo snapshot trong manifest với dữ liệu đọc ở snapshot hiện tại. [Mã nguồn M1](../../lab/src/template.py#L58)
 
-Để xem trực tiếp kết quả, mình dùng lệnh sau từ thư mục gốc của repo:
+Có thể tái hiện kết quả từ thư mục gốc của repo bằng lệnh sau.
 
 ```powershell
 .\.venv\Scripts\python.exe -c "import sys; sys.path.insert(0, 'lab/src'); from template import run_time_travel_proof; r = run_time_travel_proof(); print(r['snap_v1'], r['historical_cod_text']); print(r['snap_v2'], r['latest_cod_text']); print(r['current_snapshot_after_time_travel'])"
 ```
 
-Với `CHUNK-COD-01A`, mức phí ở snapshot đã ghim là [điền mức phí cũ], còn ở snapshot mới là [điền mức phí mới]. ID ở dòng cuối là [điền ID và so sánh với ID ở dòng thứ hai]. Hai mức phí cho biết nội dung chính sách đã thay đổi. Việc đối chiếu hai ID cho biết sau lượt đọc lịch sử, bảng đang trỏ tới phiên bản nào.
+Với `CHUNK-COD-01A`, snapshot `1001` trong manifest cho mức phí COD **1.5%**, còn snapshot `1002` cho mức phí **2.0%**. Dòng cuối in ra `1002`, trùng với ID của snapshot mới. Sau lượt đọc lịch sử, bảng vẫn trỏ tới phiên bản có mức phí 2.0%.
 
 ## 7. Tài liệu tham khảo
 
