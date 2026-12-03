@@ -4,12 +4,12 @@
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
-- Lớp:
+- Họ và tên: Nguyễn Hoa Thanh Tùng
+- MSSV: 2A202603519
+- Lớp: K5-L3L4-Track2
 - Repo bài nộp:
 - Commit được nộp:
-- Python, hệ điều hành và phiên bản dependency thực tế:
+- Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.5, Windows, NumPy 2.0.2, pytest 8.4.2.
 
 ## 2. Tóm tắt cách làm
 
@@ -20,6 +20,9 @@ Mô tả cách ghim run manifest, đọc snapshot, xóa logic/vật lý và cậ
 Dẫn đến code `../../lab/src/template.py` và log đã tạo trong `../../lab/results`. Không thay hướng dẫn bằng số mẫu của đề nếu chưa chạy ra kết quả đó.
 
 ### M1 — Time Travel và Run Manifest
+
+- [Log kiểm thử M1](../../lab/results/pytest-m1.txt)
+- [Run manifest](../../lab/results/run_manifest.json)
 
 Ghi hành vi quan sát được, lệnh kiểm tra, commit và đường dẫn log. Giải thích bằng kết quả của bạn: Đọc được 1.5% ở snapshot cũ và 2.0% ở latest; current snapshot vẫn là v2.
 
