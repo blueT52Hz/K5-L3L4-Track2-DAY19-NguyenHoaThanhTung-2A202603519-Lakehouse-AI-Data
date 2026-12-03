@@ -5,7 +5,7 @@
 - Họ và tên: Nguyễn Hoa Thanh Tùng
 - MSSV: 2A202603519
 - Lớp: K5-L3L4-Track2
-- Repo bài nộp: [Điền URL repo cá nhân sau khi push.]
+- Repo bài nộp: [Repo GitHub](https://github.com/blueT52Hz/K5-L3L4-Track2-DAY19-NguyenHoaThanhTung-2A202603519-Lakehouse-AI-Data)
 - Commit được nộp: [Điền mã commit chứa phiên bản code và bằng chứng dùng để nộp.]
 - Môi trường: Windows, Python 3.12.5, NumPy 2.0.2, pytest 8.4.2.
 
@@ -26,7 +26,7 @@ Các test M1–M5 dùng lệnh `python lab/tools/test_lab.py lab/tests/autograde
 | M3 · Thu hồi chunk | Sau xóa logic, snapshot mới ẩn `CHUNK-RECALL-01`, còn snapshot trước đó vẫn đọc được chunk. Sau `expire_snapshots(keep_last=1)`, đọc snapshot cũ gây `KeyError` nhưng file vẫn tồn tại. File chứa chunk chỉ biến mất sau `remove_orphan_files()`, khi không còn snapshot nào tham chiếu tới nó. | `a8f6d09` · [Log M3](../../lab/results/pytest-m3.txt) |
 | M4 · Tính lại embedding | Lượt đầu tạo 8 vector 64 chiều. Khi cập nhật corpus, chỉ 2 chunk đổi nội dung nên cần thêm 2 lượt tính. Chuyển sang 128 chiều cần 8 lượt nữa. Kết quả giữ đủ **18 vector**, gồm 10 vector 64 chiều và 8 vector 128 chiều. | `16a7c15` · [Log M4](../../lab/results/pytest-m4.txt) |
 | M5 · Lọc theo phân vùng | Ghi riêng từng nhóm bưu cục tạo 4 file. Với bộ lọc vùng `HN` và bưu cục `HN-CG`, metadata phân vùng cho phép bỏ qua 3 file. Đọc file còn lại trả về đúng `CHUNK-COD-01A` và `CHUNK-COD-01B`. | `bf0cfca` · [Log M5](../../lab/results/pytest-m5.txt) |
-| S1 · Nâng v2 lên v3 | Sau khi nâng bảng và xóa logic `CHUNK-SLA-04B`, snapshot v2 vẫn đọc được 8 dòng. Snapshot v3 còn 7 dòng, mỗi dòng có `_row_id`. Engine ghi ID của dòng bị xóa vào file JSON riêng để mô phỏng deletion vector. | [Điền commit S1 sau khi commit.] · [Log S1](../../lab/results/pytest-stretch.txt) |
+| S1 · Nâng v2 lên v3 | Sau khi nâng bảng và xóa logic `CHUNK-SLA-04B`, snapshot v2 vẫn đọc được 8 dòng. Snapshot v3 còn 7 dòng, mỗi dòng có `_row_id`. Engine ghi ID của dòng bị xóa vào file JSON riêng để mô phỏng deletion vector. | [cb79028](https://github.com/blueT52Hz/K5-L3L4-Track2-DAY19-NguyenHoaThanhTung-2A202603519-Lakehouse-AI-Data/commit/cb79028) · [Log S1](../../lab/results/pytest-stretch.txt) |
 
 ## 4. Quyết định kỹ thuật
 
